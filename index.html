@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Array Methods – Beginner Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JavaScript Array Methods – Beginner Cheat Table</h1>
+<p class="tagline">Dekhte hi samajh aa jaye – Beginner Friendly</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Method</th>
+      <th>One Word</th>
+      <th>Short Description</th>
+      <th>Syntax</th>
+      <th>Original Change?</th>
+      <th>Use Kab Karein?</th>
+      <th>Return Kya Karta Hai?</th>
+      <th>Loop Type?</th>
+      <th>Exam / Trick Tip</th>
+      <th>Common Beginner Mistake</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td><td>push()</td><td>Add</td><td>End mein item add karta hai</td>
+      <td>arr.push(v)</td><td>Yes</td><td>Last mein add karna</td>
+      <td>New length</td><td>No</td><td>Add at end</td><td>Sochte hain item return hota hai</td>
+    </tr>
+
+    <tr>
+      <td>2</td><td>pop()</td><td>Remove</td><td>Last item delete karta hai</td>
+      <td>arr.pop()</td><td>Yes</td><td>Last hatana</td>
+      <td>Removed item</td><td>No</td><td>Remove from end</td><td>Sochte hain length return hoti</td>
+    </tr>
+
+    <tr>
+      <td>3</td><td>shift()</td><td>Remove</td><td>Start ka item delete</td>
+      <td>arr.shift()</td><td>Yes</td><td>First hatana</td>
+      <td>Removed item</td><td>No</td><td>Remove from start</td><td>Performance slow hota hai</td>
+    </tr>
+
+    <tr>
+      <td>4</td><td>unshift()</td><td>Add</td><td>Start mein add</td>
+      <td>arr.unshift(v)</td><td>Yes</td><td>Start mein add</td>
+      <td>New length</td><td>No</td><td>Add at start</td><td>Sochte hain item return hota</td>
+    </tr>
+
+    <tr>
+      <td>5</td><td>length</td><td>Count</td><td>Total items</td>
+      <td>arr.length</td><td>No</td><td>Count chahiye</td>
+      <td>Number</td><td>No</td><td>Size of array</td><td>Method samajh lete hain</td>
+    </tr>
+
+    <tr>
+      <td>6</td><td>indexOf()</td><td>Search</td><td>Index batata</td>
+      <td>arr.indexOf(v)</td><td>No</td><td>Position</td>
+      <td>Index / -1</td><td>No</td><td>Not found = -1</td><td>-1 ko ignore kar dete</td>
+    </tr>
+
+    <tr>
+      <td>7</td><td>includes()</td><td>Check</td><td>Hai ya nahi</td>
+      <td>arr.includes(v)</td><td>No</td><td>Exist check</td>
+      <td>true/false</td><td>No</td><td>Simple check</td><td>Index expect karte</td>
+    </tr>
+
+    <tr>
+      <td>8</td><td>join()</td><td>Merge</td><td>String banata</td>
+      <td>arr.join("-")</td><td>No</td><td>Text banana</td>
+      <td>String</td><td>No</td><td>Array → String</td><td>Original change samajh lete</td>
+    </tr>
+
+    <tr>
+      <td>9</td><td>slice()</td><td>Copy</td><td>Part copy</td>
+      <td>arr.slice(a,b)</td><td>No</td><td>Safe copy</td>
+      <td>New array</td><td>No</td><td>End include nahi</td><td>End ko include kar lete</td>
+    </tr>
+
+    <tr>
+      <td>10</td><td>splice()</td><td>Edit</td><td>Edit array</td>
+      <td>arr.splice(i,n)</td><td>Yes</td><td>Edit karna</td>
+      <td>Deleted items</td><td>No</td><td>Danger method</td><td>Original change bhool jate</td>
+    </tr>
+
+    <tr>
+      <td>11</td><td>concat()</td><td>Join</td><td>Arrays jor</td>
+      <td>a.concat(b)</td><td>No</td><td>Multiple arrays</td>
+      <td>New array</td><td>No</td><td>Safe join</td><td>Original change samajh lete</td>
+    </tr>
+
+    <tr>
+      <td>12</td><td>forEach()</td><td>Loop</td><td>Har item</td>
+      <td>arr.forEach(fn)</td><td>No</td><td>Print / show</td>
+      <td>Nothing</td><td>Yes</td><td>No return</td><td>New array expect karte</td>
+    </tr>
+
+    <tr>
+      <td>13</td><td>map()</td><td>Change</td><td>Naya array</td>
+      <td>arr.map(fn)</td><td>No</td><td>Transform</td>
+      <td>New array</td><td>Yes</td><td>Return zaroori</td><td>Return bhool jate</td>
+    </tr>
+
+    <tr>
+      <td>14</td><td>filter()</td><td>Select</td><td>Condition items</td>
+      <td>arr.filter(fn)</td><td>No</td><td>Select karna</td>
+      <td>New array</td><td>Yes</td><td>true/false logic</td><td>Return bhool jate</td>
+    </tr>
+
+    <tr>
+      <td>15</td><td>find()</td><td>First</td><td>Pehla match</td>
+      <td>arr.find(fn)</td><td>No</td><td>Single value</td>
+      <td>Value / undefined</td><td>Yes</td><td>Only first</td><td>Multiple expect karte</td>
+    </tr>
+
+    <tr>
+      <td>16</td><td>reduce()</td><td>Combine</td><td>One result</td>
+      <td>arr.reduce(fn,0)</td><td>No</td><td>Total</td>
+      <td>Single value</td><td>Yes</td><td>Accumulator use</td><td>Initial value bhool jate</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
